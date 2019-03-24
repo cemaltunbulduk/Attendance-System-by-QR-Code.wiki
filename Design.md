@@ -3,7 +3,7 @@
 Berkan GÜREL, Cem Nurettin ALTUNBULDUK, Can Koral ADALI
 
 ## Table of Contents:
-* [Vision Statement](Vision Statement: )
+* [Vision Statement](https://github.com/cemaltunbulduk/-Attandance-System-by-QR-Code/wiki/Design)
 
 
 ## Vision Statement:
