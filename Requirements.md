@@ -7,18 +7,18 @@
 ## Table of Contents:
 
 * [Vision Statement](#vision-statement)
-* [Feature List](#feature-list)
-* [UI Sketches](#ui-sketches)
+* [UML Use Case Diagram](##uml-use-case-diagram)
 * [Key Use Cases](#key-use-cases)
+* [UI Sketches](#ui-sketches)
 * [Architecture](#architecture)
 
 
 ## Vision Statement
 
-## Feature List
-
-## UI Sketches
+## UML Use Case Diagram
 
 ## Key Use Cases
+
+## UI Sketches
 
 ## Architecture
