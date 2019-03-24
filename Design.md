@@ -10,8 +10,12 @@ Berkan GÜREL, Cem Nurettin ALTUNBULDUK, Can Koral ADALI
 * [Architecture](#architecture)
 
 
-### Vision Statement:
-### UML Use Cases
-### Key Use Cases
-### UI Sketches
-### Architecture
+## Vision Statement:
+
+## UML Use Cases
+
+## Key Use Cases
+
+## UI Sketches
+
+## Architecture
