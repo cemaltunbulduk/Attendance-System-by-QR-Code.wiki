@@ -4,18 +4,14 @@ Berkan GÜREL, Cem Nurettin ALTUNBULDUK, Can Koral ADALI
 
 ## Table of Contents:
 * [Vision Statement](#vision-statement)
-* [Feature List](#feature-list)
+* [UML Use Cases](#uml-use-cases)
+* [Key Use Cases](#key-use-cases)
 * [UI Sketches](#ui-sketches)
-* [Use Cases](#use-cases)
-* [Interfaces](#interfaces)
-* [Diagrams](#diagrams)
 * [Architecture](#architecture)
 
 
 ### Vision Statement:
-### Feature List
+### UML Use Cases
+### Key Use Cases
 ### UI Sketches
-### Use Cases
-### Interfaces
-### Diagrams
 ### Architecture
