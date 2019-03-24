@@ -1,9 +1,11 @@
 # B.C.K
 ## Team Members:
-Berkan GÜREL, Nurettin Cem ALTUNBULDUK, Can Koral ADALI
+Berkan GÜREL, Cem Nurettin ALTUNBULDUK, Can Koral ADALI
 
 ## Table of Contents:
 * [Vision Statement](#vision-statement)
+* [Feature List](#feature-list)
 
 
-## Vision Statement:
+### Vision Statement:
+### Feature List
