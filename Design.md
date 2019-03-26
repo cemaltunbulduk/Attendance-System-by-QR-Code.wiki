@@ -15,8 +15,7 @@ Berkan GÜREL, Cem Nurettin ALTUNBULDUK, Can Koral ADALI
 ## UML Diagrams:
 
 ## Use Cases:
-![Use Case Diagram](https://www.photobox.co.uk/my/photo/full?photo_id=501753894319)
-
+https://ibb.co/gSHkgyL
 ## UI Sketches:
 
 ## Architecture:
