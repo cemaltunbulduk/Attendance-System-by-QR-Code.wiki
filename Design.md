@@ -13,7 +13,7 @@ Berkan GÜREL, Cem Nurettin ALTUNBULDUK, Can Koral ADALI
 ## Vision Statement:
 
 ## UML Diagrams:
-
+https://ibb.co/wKddkJS
 ## Use Cases:
 https://ibb.co/gSHkgyL
 ## UI Sketches:
