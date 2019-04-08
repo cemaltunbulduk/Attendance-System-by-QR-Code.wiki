@@ -24,6 +24,8 @@ The purpose of this project is providing a quick and basic solution for attendan
  - Teachers can open classes that they're teaching to. 
  - Teachers can see which student is in the class or not when they're taking attendance.
 
+## Key Use Cases
+
 ## UML Use Case Diagram
 
 ## UI Sketches
