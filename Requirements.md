@@ -8,7 +8,8 @@
 
 * [Vision Statement](#vision-statement)
 * [UML Use Case Diagram](##uml-use-case-diagram)
-* [Key Use Cases](#key-use-cases)
+* [Feature List](#key-use-cases)
+* [Key Use Cases](#feature-list)
 * [UI Sketches](#ui-sketches)
 * [Architecture](#architecture)
 
