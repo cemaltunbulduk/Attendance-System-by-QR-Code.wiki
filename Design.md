@@ -16,7 +16,7 @@ The purpose of this project is providing a quick and basic solution for attendan
 
 
 ## UML Diagrams:
-![](https://ibb.co/wKddkJS)
+https://ibb.co/wKddkJS
 ## Use Cases:
 https://ibb.co/gSHkgyL
 ## UI Sketches:
