@@ -31,3 +31,15 @@ The purpose of this project is providing a quick and basic solution for attendan
 ## UI Sketches
 
 ## Architecture
+
+**Backend**
+
+* Java
+
+**Frontend**
+
+* Android Studio
+
+**Database**
+
+* MySQL
