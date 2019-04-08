@@ -26,8 +26,6 @@ The purpose of this project is providing a quick and basic solution for attendan
 
 ## UML Use Case Diagram
 
-## Key Use Cases
-
 ## UI Sketches
 
 ## Architecture
