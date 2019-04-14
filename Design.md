@@ -20,5 +20,10 @@ https://ibb.co/wKddkJS
 ## Use Cases:
 https://ibb.co/gSHkgyL
 ## UI Sketches:
+![](https://github.com/cemaltunbulduk/Attendance-System-by-QR-Code/blob/master/1.png)
+![](https://github.com/cemaltunbulduk/Attendance-System-by-QR-Code/blob/master/2.png)
+![](https://github.com/cemaltunbulduk/Attendance-System-by-QR-Code/blob/master/3.png)
+![](https://github.com/cemaltunbulduk/Attendance-System-by-QR-Code/blob/master/4.png)
+![](https://github.com/cemaltunbulduk/Attendance-System-by-QR-Code/blob/master/5.png)
 
 ## Architecture:
