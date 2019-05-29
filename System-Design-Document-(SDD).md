@@ -37,3 +37,7 @@ It has a strong editor tool for developing creative UI and emulators for differe
 It also has a very useful Gradle plugin using which you can create application files (apks) with different configurations. Moreover it makes exporting and uploading apk on playstore easy with a single click. It also has ANT build if you prefer that.
 
 Also we choose MySQL, because MySQL Server is important for fast management of broad databases. Stories of its prosperity abound from rigorous production environments. MySQL Server undergoes regular development so it can accommodate essential functions. It comes with powerful security, connectivity and speed, factors that enhance its performance when it comes to gaining internet access.
+
+# 3. Proposed software architecture
+## i. Overview
+Any operating system and any browser that owns internet connection are able to run the system.
