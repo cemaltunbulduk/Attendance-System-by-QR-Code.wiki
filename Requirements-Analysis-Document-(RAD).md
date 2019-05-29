@@ -29,7 +29,7 @@ We will apply the attendence system for schools. Users will log in to the app wi
 Java, MySQL are all connected during creating our system.
 
 # 3.Proposed system
-i.Overview
+## i.Overview
 For mobile Android operating system and for PC any browser that owns internet connection are able to run the system.
 
 ## ii.Functional requirements
@@ -44,3 +44,29 @@ For mobile Android operating system and for PC any browser that owns internet co
 2. User will allow the camera of her/his mobile phone.
 3. With stable angle app will scan the code and sends info to database.
 
+## iii.Non functional requirements
+### a.Usability
+After login, the user can make a polling with using mobile phone camera.
+The attendence can be displayed in list format in DBMS.
+Exit button on Android installed device to exit the system is sufficient.
+
+### b.Reliability
+QR Attendence System has own security system for users which does not allow access of other users information and other owners pets.
+
+### c.Performance
+There is no problem in performance. Our minimum requirement is a standard computer/mobile with electrical and internet connection.
+
+### d.Supportability
+Our system supports any browser and Android device with an internet connection.
+
+### e.Implementation
+In our project, we use java and Android Studio with MySQL database system.
+
+### f.Interface
+The interface is working in Android device or standart PC. The interface may vary according to the user.
+
+### g.Packaging
+Our system is accessible via Android devices or standart PC which have an internet connection.
+
+### h.Legal
+Ownership and idea are specific for us except frameworks.
