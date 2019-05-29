@@ -27,6 +27,13 @@ QR Attendance System designed and implented for class polling and it is a open s
 ## Philosophy
 QR Attendance System is an open source project and the software runs under a Java license building bricks from bottom to top rely on open source software, tools, services, methodologies, and techniques. We try to use open source standards as much as possible to the benefit of the open source community and its members.
 
-This page provides information about the server-side and client-side software stacks used and the various concepts, like for instance authentication or security in general
+This page provides information about the server-side and client-side software stacks used and the various concepts, like for instance authentication or security in general.
 
 ## Overview
+The general architecture of the QR Attendance System monitors a client-server approach. Beckend provides service through Java via Android Studio, PHP via MySQL. The main reason that we choose Android Studio, Android studio is the official IDE (Integrated Development Environment) or tool (layman terms) for developing application exclusively for Android platform.
+
+It has a strong editor tool for developing creative UI and emulators for different versions to test and simulate sensors without having actual Android devices.
+
+It also has a very useful Gradle plugin using which you can create application files (apks) with different configurations. Moreover it makes exporting and uploading apk on playstore easy with a single click. It also has ANT build if you prefer that.
+
+Also we choose MySQL, because MySQL Server is important for fast management of broad databases. Stories of its prosperity abound from rigorous production environments. MySQL Server undergoes regular development so it can accommodate essential functions. It comes with powerful security, connectivity and speed, factors that enhance its performance when it comes to gaining internet access.
