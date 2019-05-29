@@ -20,7 +20,7 @@ CENG396 Software Engineering Spring Semester
 
 * [Requirements](https://github.com/cemaltunbulduk/Attendance-System-by-QR-Code/wiki/Requirements)
 
-* RAD
+* [RAD](https://github.com/cemaltunbulduk/Attendance-System-by-QR-Code/wiki/Requirements-Analysis-Document-(RAD))
 
 * SDD
 
