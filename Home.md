@@ -16,7 +16,7 @@ CENG396 Software Engineering Spring Semester
 
 ## Contents:
 
-* Design
+* [Design](https://github.com/cemaltunbulduk/Attendance-System-by-QR-Code/wiki/Design)
 
 * Requirements
 
