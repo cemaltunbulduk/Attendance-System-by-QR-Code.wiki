@@ -13,13 +13,13 @@ By creating a attendence system our objective is making a simple and user-friend
 IDE: An integrated development environment (IDE) is a software suite that consolidates basic tools required to write and test software.
 
 ## v.References
-[MySQL](https://www.mysql.com)
+* [MySQL](https://www.mysql.com)
 
-[Java Programming Language](https://www.java.com/tr/download/)
+* [Java Programming Language](https://www.java.com/tr/download/)
 
-[Android Studio IDE](https://developer.android.com/studio)
+* [Android Studio IDE](https://developer.android.com/studio)
 
-[Stack Overflow](https://stackoverflow.com)
+* [Stack Overflow](https://stackoverflow.com)
 
 ## vi.Overview
 We will apply the attendence system for schools. Users will log in to the app with school mails and scan the QR code. Once the scanning is completed, they will be seen  as in the class. This will create practicality and time saving with technology involved.
