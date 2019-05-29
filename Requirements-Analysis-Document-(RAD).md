@@ -8,8 +8,7 @@ The purpose of this project is providing a quick and basic solution for attendan
 ## iii. Objectives and success criteria of the project
 By creating a attendence system our objective is making a simple and user-friendly system that students and teachers saves time with a practical and technologycial method. Our success criteria is a creating a fluently and fully functional QR Attendence Sytem.
 
-iv. Definitions, acronyms, and abbreviations
-
+## iv. Definitions, acronyms, and abbreviations
 
 IDE: An integrated development environment (IDE) is a software suite that consolidates basic tools required to write and test software.
 
