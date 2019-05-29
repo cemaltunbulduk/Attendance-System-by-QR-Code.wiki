@@ -19,3 +19,14 @@ IDE: An integrated development environment (IDE) is a software suite that consol
 
 ## v.Overview
 We will apply the attendence system for schools. Users will log in to the app with school mails and scan the QR code. Once the scanning is completed, they will be seen as in the class. This will create practicality and time saving with technology involved.
+
+# 2. Current software architecture
+## Introduction
+QR Attendance System designed and implented for class polling and it is a open source project. Program saves information in database.
+
+## Philosophy
+QR Attendance System is an open source project and the software runs under a Java license building bricks from bottom to top rely on open source software, tools, services, methodologies, and techniques. We try to use open source standards as much as possible to the benefit of the open source community and its members.
+
+This page provides information about the server-side and client-side software stacks used and the various concepts, like for instance authentication or security in general
+
+## Overview
