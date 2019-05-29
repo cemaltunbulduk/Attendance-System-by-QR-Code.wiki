@@ -8,7 +8,7 @@ In our project we wanted to design a QR Attendance System to save time practical
 ## iii. Definitions, acronyms, and abbreviations
 IDE: An integrated development environment (IDE) is a software suite that consolidates basic tools required to write and test software.
 
-## iv.References
+## iv. References
 * [MySQL](https://www.mysql.com)
 
 * [Java Programming Language](https://www.java.com/tr/download/)
@@ -17,7 +17,7 @@ IDE: An integrated development environment (IDE) is a software suite that consol
 
 * [Stack Overflow](https://stackoverflow.com)
 
-## v.Overview
+## v. Overview
 We will apply the attendence system for schools. Users will log in to the app with school mails and scan the QR code. Once the scanning is completed, they will be seen as in the class. This will create practicality and time saving with technology involved.
 
 # 2. Current software architecture
