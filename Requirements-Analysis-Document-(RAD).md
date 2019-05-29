@@ -26,4 +26,21 @@ IDE: An integrated development environment (IDE) is a software suite that consol
 We will apply the attendence system for schools. Users will log in to the app with school mails and scan the QR code. Once the scanning is completed, they will be seen  as in the class. This will create practicality and time saving with technology involved.
 
 # 2.Current system
-Java, MySQL are all connected during creating our system
+Java, MySQL are all connected during creating our system.
+
+# 3.Proposed system
+i.Overview
+For mobile Android operating system and for PC any browser that owns internet connection are able to run the system.
+
+## ii.Functional requirements
+### User Log In:
+1. A user enters mail and password.
+2. The user logs in as a student via role selector.
+3. The user logs in as a teacher via role selector.
+4. Each user are able to access different types of data.
+
+### QR Scanning for Students:
+1. After log-in students automatically directed to QR Scanning Screen.
+2. User will allow the camera of her/his mobile phone.
+3. With stable angle app will scan the code and sends info to database.
+
