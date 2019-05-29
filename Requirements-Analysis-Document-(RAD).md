@@ -70,3 +70,15 @@ Our system is accessible via Android devices or standart PC which have an intern
 
 ### h.Legal
 Ownership and idea are specific for us except frameworks.
+
+## iv.System models
+### a.Scenarios
+1.Students or teachers can log in email and password.
+
+2.Teacher can create a QR Code for spesific attendence system after log-in.
+
+3.Students can scan the QR Code after  log-in.
+
+4.Teacher can view the attendance list via database.
+
+5.Students or teachers presses the log-out button for quit the system.
