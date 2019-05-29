@@ -2,9 +2,9 @@
 Welcome to the B.C.K.'s QR Attendance wiki. QR Attendance System aims to save time for both students and teachers with a simple solution. With an easy-to-use interface, all users can use the system with their official school mails and passwords.
 Team Members:
 
-Berkan GÜREL
-Cem Nurettin ALTUNBULDUK
-Can Koral ADALI
+* Berkan GÜREL
+* Cem Nurettin ALTUNBULDUK
+* Can Koral ADALI
 
 This Project is prepared as a term project for;
 
@@ -15,15 +15,15 @@ CENG396 Software Engineering Spring Semester
 [Piazza CENG396 Course Link](https://piazza.com/class/js3mpgvp7444c)
 
 ## Contents:
-Design
 
-Requirements
+* Design
 
+* Requirements
 
-RAD
+* RAD
 
-SDD
+* SDD
 
-Installation
+* Installation
 
-User Manual
+* User Manual
