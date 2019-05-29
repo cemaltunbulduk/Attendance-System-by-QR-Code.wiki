@@ -22,8 +22,8 @@ IDE: An integrated development environment (IDE) is a software suite that consol
 
 [Stack Overflow](https://stackoverflow.com)
 
-vi.Overview
+## vi.Overview
 We will apply the attendence system for schools. Users will log in to the app with school mails and scan the QR code. Once the scanning is completed, they will be seen  as in the class. This will create practicality and time saving with technology involved.
 
-2.Current system
+# 2.Current system
 Java, MySQL are all connected during creating our system
