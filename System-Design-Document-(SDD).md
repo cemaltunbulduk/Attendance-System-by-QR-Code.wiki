@@ -58,9 +58,10 @@ It's a plain text file format that's completely readable in a text editor and es
 * SQL database files:
 There is a standart database for a system like this. There is enough tables for stable working. Tables created for attendance, students etc.
 
+## v. Access control and security
+![Adsız](https://user-images.githubusercontent.com/48567282/58729859-2b676a00-83f3-11e9-8668-95bd49612662.png)
 
-## vi. Global software control
-Our system's server will be event-driven in order to avoid race conditions since two users have the potential of requesting data simultaneously. Event-driven control shall be maintained for both the application servers as well as the management servers.
+
 ## vii. Boundary conditions
 Identifying Boundary Conditions During this activity administrator use cases. QR Attendance System, the life of the persistent objects time-consuming.
 
