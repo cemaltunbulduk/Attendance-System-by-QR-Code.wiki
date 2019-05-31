@@ -62,7 +62,7 @@ There is a standart database for a system like this. There is enough tables for 
 ![Adsız](https://user-images.githubusercontent.com/48567282/58729859-2b676a00-83f3-11e9-8668-95bd49612662.png)
 
 
-## vii. Boundary conditions
+## vi. Boundary conditions
 Identifying Boundary Conditions During this activity administrator use cases. QR Attendance System, the life of the persistent objects time-consuming.
 
 Use case boundary: Student can reach login, scan QR Code in use case diagram boundary profile management.
