@@ -92,3 +92,14 @@ Ownership and idea are specific for us except frameworks.
 ![2](https://user-images.githubusercontent.com/48567282/58726086-754b5280-83e9-11e9-9a95-02f1cf2aed2d.jpg)
 ![3](https://user-images.githubusercontent.com/48567282/58726087-754b5280-83e9-11e9-8d22-a76d5ee930ee.jpg)
 ![4](https://user-images.githubusercontent.com/48567282/58726088-75e3e900-83e9-11e9-9ee1-9761fec19494.jpg)
+
+# 4. Glossary
+Java: Programming language
+
+PHP: Web Development language
+
+Mysql: Database
+
+Teacher: User with access to create QR and view tables
+
+Students: User with access to scan QR code
