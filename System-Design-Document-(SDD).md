@@ -42,6 +42,9 @@ Also we choose MySQL, because MySQL Server is important for fast management of b
 ## i. Overview
 Any operating system and any browser that owns internet connection are able to run the system.
 
+## ii. Subsystem Decomposition
+![](https://github.com/cemaltunbulduk/Attendance-System-by-QR-Code/blob/master/pics/subsystem.png)
+
 ## iii. Hardware/Software Mapping
 ![](https://github.com/cemaltunbulduk/Attendance-System-by-QR-Code/blob/master/pics/hardwareSoftwaremap.png)
 
