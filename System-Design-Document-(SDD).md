@@ -41,3 +41,10 @@ Also we choose MySQL, because MySQL Server is important for fast management of b
 # 3. Proposed software architecture
 ## i. Overview
 Any operating system and any browser that owns internet connection are able to run the system.
+
+# Glossary
+Java: Programming language
+PHP: Web Development language
+Mysql: Database
+Teacher: User with access to create QR and view tables
+Students: User with access to scan QR code
