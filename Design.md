@@ -20,10 +20,9 @@ The purpose of this project is providing a quick and basic solution for attendan
 ## UML Use Case Diagram:
 ![](https://github.com/cemaltunbulduk/Attendance-System-by-QR-Code/blob/master/pics/QR_Attendance_Use_Case.png)
 ## UI Sketches:
-![](https://github.com/cemaltunbulduk/Attendance-System-by-QR-Code/blob/master/pics/1.png)
-![](https://github.com/cemaltunbulduk/Attendance-System-by-QR-Code/blob/master/pics/2.png)
-![](https://github.com/cemaltunbulduk/Attendance-System-by-QR-Code/blob/master/pics/3.png)
-![](https://github.com/cemaltunbulduk/Attendance-System-by-QR-Code/blob/master/pics/4.png)
-![](https://github.com/cemaltunbulduk/Attendance-System-by-QR-Code/blob/master/pics/5.png)
+![](https://github.com/cemaltunbulduk/Attendance-System-by-QR-Code/blob/master/pics/1.jpg)
+![](https://github.com/cemaltunbulduk/Attendance-System-by-QR-Code/blob/master/pics/2.jpg)
+![](https://github.com/cemaltunbulduk/Attendance-System-by-QR-Code/blob/master/pics/3.jpg)
+![](https://github.com/cemaltunbulduk/Attendance-System-by-QR-Code/blob/master/pics/4.jpg)
 
 ## Architecture:
