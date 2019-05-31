@@ -25,9 +25,9 @@ The purpose of this project is providing a quick and basic solution for attendan
  - Teachers can see which student is in the class or not when they're taking attendance.
 
 ## UML Diagrams:
-![](https://github.com/cemaltunbulduk/Attendance-System-by-QR-Code/blob/master/pics/QR_Attendance_UML.png)
+![](https://github.com/cemaltunbulduk/Attendance-System-by-QR-Code/blob/master/pics/UML_Class_Diagram.png)
 ## Use Cases:
-![](https://github.com/cemaltunbulduk/Attendance-System-by-QR-Code/blob/master/pics/QR_Attendance_Use-case.png)
+![](https://github.com/cemaltunbulduk/Attendance-System-by-QR-Code/blob/master/pics/QR_Attendance_Use_Case.png)
 ## UI Sketches:
 ![](https://github.com/cemaltunbulduk/Attendance-System-by-QR-Code/blob/master/pics/1.jpg)
 ![](https://github.com/cemaltunbulduk/Attendance-System-by-QR-Code/blob/master/pics/2.jpg)
