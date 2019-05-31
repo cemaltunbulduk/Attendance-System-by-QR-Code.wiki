@@ -45,6 +45,19 @@ Any operating system and any browser that owns internet connection are able to r
 ## iii. Hardware/Software Mapping
 ![](https://github.com/cemaltunbulduk/Attendance-System-by-QR-Code/blob/master/pics/hardwareSoftwaremap.png)
 
+## iv. Persistent data management
+The persistent data will be stored in the file system. For example;
+* xml files:
+They are plain text files that don't do anything in and of themselves except describe the transportation, structure, and storage of data.
+* java files:
+It's a plain text file format that's completely readable in a text editor and essential to the entire process of building Java applications.
+
+* SQL database files:
+There is a standart database for a system like this. There is enough tables for stable working. Tables created for attendance, students etc.
+
+
+## vi. Global software control
+Our system's server will be event-driven in order to avoid race conditions since two users have the potential of requesting data simultaneously. Event-driven control shall be maintained for both the application servers as well as the management servers.
 ## vii. Boundary conditions
 Identifying Boundary Conditions During this activity administrator use cases. QR Attendance System, the life of the persistent objects time-consuming.
 
