@@ -81,3 +81,5 @@ Ownership and idea are specific for us except frameworks.
 4.Teacher can view the attendance list via database.
 
 5.Students or teachers presses the log-out button for quit the system.
+### b. Use Case 
+![](https://github.com/cemaltunbulduk/Attendance-System-by-QR-Code/pics/pics/QR_Attendance_Use_Case.png)
