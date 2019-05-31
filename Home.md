@@ -26,4 +26,4 @@ CENG396 Software Engineering Spring Semester
 
 * [Installation](https://github.com/cemaltunbulduk/Attendance-System-by-QR-Code/wiki/Installation)
 
-* [User Manual]()
+* [User Manual](https://github.com/cemaltunbulduk/Attendance-System-by-QR-Code/wiki/User-Manual)
