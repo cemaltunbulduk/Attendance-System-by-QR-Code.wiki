@@ -24,6 +24,6 @@ CENG396 Software Engineering Spring Semester
 
 * [SDD](https://github.com/cemaltunbulduk/Attendance-System-by-QR-Code/wiki/System-Design-Document-(SDD))
 
-* [Installation]()
+* [Installation](https://github.com/cemaltunbulduk/Attendance-System-by-QR-Code/wiki/Installation)
 
 * [User Manual]()
