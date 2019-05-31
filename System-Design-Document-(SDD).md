@@ -43,7 +43,7 @@ Also we choose MySQL, because MySQL Server is important for fast management of b
 Any operating system and any browser that owns internet connection are able to run the system.
 
 ## iii. Hardware/Software Mapping
-![](pics/hardwareSoftwaremap.png)
+![](https://github.com/cemaltunbulduk/Attendance-System-by-QR-Code/blob/master/pics/hardwareSoftwaremap.png)
 
 ## vii. Boundary conditions
 Identifying Boundary Conditions During this activity administrator use cases. QR Attendance System, the life of the persistent objects time-consuming.
