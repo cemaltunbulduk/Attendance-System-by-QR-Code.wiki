@@ -82,4 +82,7 @@ Ownership and idea are specific for us except frameworks.
 
 5.Students or teachers presses the log-out button for quit the system.
 ### b. Use Case 
-![](https://github.com/cemaltunbulduk/Attendance-System-by-QR-Code/pics/QR_Attendance_Use_Case.png)
+![QR_Attendance_Use_Case](https://user-images.githubusercontent.com/48567282/58725677-6a43f280-83e8-11e9-844a-d13760dae020.png)
+
+### c. UML Class Diagram
+![UML_Class_Diagram](https://user-images.githubusercontent.com/48567282/58725730-8fd0fc00-83e8-11e9-8dbd-e85b69d11139.png)
