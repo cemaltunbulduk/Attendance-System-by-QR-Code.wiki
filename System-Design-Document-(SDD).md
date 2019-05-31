@@ -42,6 +42,17 @@ Also we choose MySQL, because MySQL Server is important for fast management of b
 ## i. Overview
 Any operating system and any browser that owns internet connection are able to run the system.
 
+## vii. Boundary conditions
+Identifying Boundary Conditions During this activity administrator use cases. QR Attendance System, the life of the persistent objects time-consuming.
+
+Use case boundary: Student can reach login, scan QR Code in use case diagram boundary profile management.
+
+Teacher user create QR Code use case diagram boundary profile management.
+
+Student is able to reach login and scan in use case diagram boundary QR Attendance System.
+Teacher user can reach the view of all attendance list in use case diagram boundary QR Attendance System.
+
+ 
 # Glossary
 Java: Programming language
 
